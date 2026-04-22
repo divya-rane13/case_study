@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+streamlit==1.32.0
+numpy
+pillow
+opencv-python
+pandas
+plotly
+matplotlib
